@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TruPay</title>
+<link rel="stylesheet" href="style.css">
+<script src="cordova.js"></script>
+<script src="script.js"></script>
+</head>
+<body>
+<div class="container">
+    <h1>TruPay</h1>
+    <div id="points">Points: 0</div>
+
+    <div class="game">
+        <img src="assets/coin.png" id="coin" onclick="collectCoin()">
+        <p>Tap the coin to earn points!</p>
+    </div>
+
+    <button onclick="showAd()">Watch Ad for Bonus</button>
+    <button onclick="redeemPoints()">Redeem Points</button>
+</div>
+</body>
+</html>
